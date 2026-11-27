@@ -114,7 +114,7 @@ public class Fraction{
 		d = Math.abs(d);
 		int gcf=n;
 		while(n != d){
-			System.out.println(n + " " + d);
+			//System.out.println(n + " " + d);
 			if (n>d){
 				n=n-d;
 				gcf=n;
