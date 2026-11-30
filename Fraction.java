@@ -48,6 +48,12 @@ public class Fraction{
 		
 	}
 	
+	public double toDouble(){
+		double n = numerator;
+		double d = denominator;  
+		return n/d;
+	}
+	
 	
 	
 	//mutator method
